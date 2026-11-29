@@ -10,7 +10,7 @@
   },
   {
     "name": "Billow Ảnh Vụ Lang Hồn",
-    "desc": "UPDATE 27.11",
+    "desc": "Đã Cập Nhật",
     "link": "",
     "image": "https://cdn.upanhlaylink.com/i/JPgEZ8jC.png",
     "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-billow-anh-vu-lang-hon",
@@ -28,7 +28,7 @@
   },
   {
     "name": "Edras Vấn Tâm Kiếm",
-    "desc": "UPDATE 26.11",
+    "desc": "Đã Cập Nhật",
     "link": "",
     "image": "https://cdn.upanhlaylink.com/i/88vMmEh6.jpg",
     "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-edras-full-new-20-11",
@@ -52,42 +52,6 @@
     "linkAndroid": "https://linkx.me/KyRvr7XO",
     "linkIos": "https://linkx.me/XeQYCC",
     "platforms": []
-  },
-  {
-    "name": "Nakroth Vụ Ảnh Lang Hồn",
-    "desc": "Update 21.11",
-    "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/BPfTbgqx.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-nakroth-vu-anh-lang-hon",
-    "linkIos": "",
-    "platforms": ["android"]
-  },
-  {
-    "name": "Pack 2 Skin Tamyn Kỉ Nguyên - Edras VTK",
-    "desc": "Update 21.11",
-    "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/gogH4jZH.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=amdroid-tamyn-ki-nguyen-edras-van-tam-kiem",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-tamyn-ki-nguyen-edras-vtk",
-    "platforms": ["android", "ios"]
-  },
-  {
-    "name": "Pack 2 Skin Edras VTK - Tamyn Robot",
-    "desc": "Update 21.11",
-    "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/dduWc8qj.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-tamyn-robot-edras-vtk",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-tamyn-robot-edras-vtk",
-    "platforms": ["android","ios"]
-  },
-  {
-    "name": "Amily Bạch Ngân",
-    "desc": "Update 21.11",
-    "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/mMQkbMzZ.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-amily-bach-ngan",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-amily-bach-ngan",
-    "platforms": ["android","ios"]
   },
   {
     "name": "Amily Thần Tội",
@@ -188,13 +152,5 @@
     "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-ellandooor-ly-han-yen",
     "platforms": ["android", "ios"]
   },
-  {
-    "name": "Florentino Benimaru",
-    "desc": "Update 17.11",
-    "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/vdPvVRRi.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-mod-skin-flo-benmarufull",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-flo-benmaru",
-    "platforms": ["android", "ios"]
-  }
+  
 ]
