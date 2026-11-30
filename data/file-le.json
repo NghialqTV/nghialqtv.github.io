@@ -54,13 +54,13 @@
     "platforms": ["android","ios"]
   },
   {
-    "name": "Amily Thần Tội",
-    "desc": "UPDATE 21.11",
+    "name": "Nakroth 7 IN 1",
+    "desc": "Đã Cập Nhật",
     "link": "",
     "image": "https://cdn.upanhlaylink.com/i/vBrACa5Y.jpg",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-amily-than-toi",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-amily-than-toi",
-    "platforms": ["android", "ios"]
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=nakroth-7-in-1",
+    "linkIos": "",
+    "platforms": ["android"]
   },
   {
     "name": "Billow 2 Dạng Trục Hoa × Vô Song",
@@ -81,13 +81,13 @@
     "platforms": ["android","ios"]
   },
   {
-    "name": "Billow Trục Hoa",
-    "desc": "Update 21.11",
+    "name": "Murad 6 In 1",
+    "desc": " Đã Cập Nhật",
     "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/i27ltCjs.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=link-moi",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-billow-truc-hoa",
-    "platforms": ["android", "ios"]
+    "image": "https://cdn.upanhlaylink.com/i/WtdzmyBL.png",
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=murad-6-in-1",
+    "linkIos": "",
+    "platforms": ["android"]
   },
   {
     "name": "Allain Benimaru",
@@ -132,24 +132,6 @@
     "image": "https://cdn.upanhlaylink.com/i/Dm8XvKE9.png",
     "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=allanin-van-tam-kiem-android",
     "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=allanin-van-tam-kiem-ios",
-    "platforms": ["android", "ios"]
-  },
-  {
-    "name": "Tamyn Kỉ Nguyên Hổ Phách",
-    "desc": "UPDATE 17.11",
-    "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/e0TYx0l9.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-tamyn-ki-nguyen",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-tamyn-ki-nguyen",
-    "platforms": ["android", "ios"]
-  },
-  {
-    "name": "Ellandor Lý Hận Yên",
-    "desc": "Update 21.11",
-    "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/8vRlbGMZ.jpg",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-ellandooor-ly-hann-yen",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-ellandooor-ly-han-yen",
     "platforms": ["android", "ios"]
   }
 ]
