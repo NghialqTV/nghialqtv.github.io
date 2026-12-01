@@ -1,16 +1,16 @@
 [
   {
     "name": "Map Sáng AOV IOS",
-    "version": "Cập Nhật 21/11 • GetKey 2 Lần - 2 Ngày Sử Dụng",
+    "version": "Cập Nhật 1/12",
     "icon": "assets/icons/app.png",
-    "link": "https://linkx.me/P99Lh",
+    "link": "https://nghialqtv.github.io/SubUnlock/index.html?id=aov-map-ios",
     "platform": "ios",
     "banner": "assets/banners/hack-map-ios.png",
-    "getKeyLink": "https://nghialqtv.github.io/SubUnlock/?id=keymenuios"
+    "getKeyLink": "https://nghialqtv.github.io/SubUnlock/index.html?id=get-key-ios"
   },
   {
     "name": "Map Sáng AOV Android",
-    "version": "Cập Nhật 15/11",
+    "version": "Cập Nhật 1/12 • GetKey 2 Lần - 2 Ngày Sử Dụng",
     "icon": "assets/icons/android-v2.png",
     "link": "https://nghialqtv.github.io/SubUnlock/index.html?id=map-aov-android",
     "platform": "android",
@@ -29,11 +29,11 @@
   },
   {
     "name": "Menu Mod Skin IOS",
-    "version": "Cập Nhật 21/11",
+    "version": "Cập Nhật 1/12",
     "icon": "assets/icons/app.png",
-    "link": "https://nghialqtv.github.io/SubUnlock/index.html?id=aov-mod",
+    "link": "https://nghialqtv.github.io/SubUnlock/index.html?id=aov-mod-ios",
     "platform": "ios",
     "banner": "assets/banners/mod-skin-ios.png",
-    "getKeyLink": "https://nghialqtv.github.io/SubUnlock/?id=keymenuios"
+    "getKeyLink": "https://nghialqtv.github.io/SubUnlock/index.html?id=get-key-ios"
   }
 ]
