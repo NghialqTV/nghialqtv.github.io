@@ -90,12 +90,12 @@
     "platforms": ["android"]
   },
   {
-    "name": "Allain Benimaru",
-    "desc": "Update 21.11",
+    "name": "Tamyn Kỉ Nguyên Hổ Phách",
+    "desc": "Đã Cập Nhật",
     "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/NnzShu3N.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-allain-benmaru",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-allain-benimaru",
+    "image": "https://cdn.upanhlaylink.com/i/y8cgf3l4.png",
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-tamyn-ki-nguyen-ho-phach",
+    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-tamyn-ki-nguye-ho-phach",
     "platforms": ["android", "ios"]
   },
   {
@@ -132,6 +132,15 @@
     "image": "https://cdn.upanhlaylink.com/i/Dm8XvKE9.png",
     "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=allanin-van-tam-kiem-android",
     "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=allanin-van-tam-kiem-ios",
+    "platforms": ["android", "ios"]
+  },
+  {
+    "name": "Billow Trục Hoa",
+    "desc": "Đã Cập Nhật",
+    "link": "",
+    "image": "https://cdn.upanhlaylink.com/i/JhcMPLnS.jpg",
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-billow-truc-hoa",
+    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-billow-truc-hoa",
     "platforms": ["android", "ios"]
   }
 ]
