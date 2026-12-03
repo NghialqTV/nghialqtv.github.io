@@ -70,3 +70,19 @@ Ví dụ nếu repository có tên `SubUnlock` và username là `nghialqtv`, đ�
 Phiên bản này tải `data/manifest.json` và các file `data/part-00001.json`, ...; nếu chưa có manifest, trang vẫn sử dụng `data.js` cũ. Admin đăng nhiều file trong **một Git commit nguyên tử** thông qua Git Data API; tránh lỗi giới hạn 1 MB/file của Contents API. Mỗi phần dưới khoảng 750 KB. Trước lần đăng, hãy nhấn **Kiểm tra kết nối** để ghi nhận SHA manifest hiện tại; sau mỗi lần đăng hãy tải lại trang và kiểm tra kết nối lại. Chỉ dùng một admin tại một thời điểm; GitHub từ chối cập nhật non-fast-forward nếu có thay đổi đồng thời.
 
 **Triển khai:** Upload tất cả file mã nguồn mới (đặc biệt `data-loader.js`, `admin.js`, `admin.html`, `index.html` và `data.js`) lên GitHub trước; sau đó vào admin, kiểm tra kết nối rồi đăng. Không đặt GitHub token vào repository hoặc trong các file JS. Dữ liệu phân mảnh được tải song song khi mở website; rất nhiều file có thể ảnh hưởng tốc độ tải. Nên sao lưu repository trước khi dùng.
+
+## Quản lý 7 danh mục JSON bằng giao diện
+
+Mở `data-admin.html` để quản lý trực tiếp các file trong thư mục `data/`:
+
+- `data/apps.json` – Ứng dụng
+- `data/file-le.json` – File lẻ
+- `data/ipa.json` – IPA
+- `data/keys.json` – Key
+- `data/modpacks.json` – Mod Pack
+- `data/mods.json` – Mod / Menu
+- `data/resources.json` – Tài nguyên
+
+Cách dùng: mở `admin.html` rồi chọn **Quản lý dữ liệu JSON**, hoặc truy cập trực tiếp `/data-admin.html`. Nhập GitHub username, repository, branch và fine-grained token có quyền **Contents: Read and write**. Nhấn **Kiểm tra kết nối & tải dữ liệu**, chọn danh mục, chọn bản ghi để sửa; sau đó nhấn **Áp dụng chỉnh sửa** và **Lưu file này lên GitHub**. Có thể thêm/xóa bản ghi, nhập JSON thay thế toàn bộ file và tải JSON về sao lưu.
+
+Trang quản lý dữ liệu chỉ cập nhật file JSON đang chọn trong `data/`; không thay đổi `data.js`, `data/manifest.json`, các file phân mảnh, `tiktok_ads/` hoặc các file ảnh. Token chỉ tồn tại trong bộ nhớ trang đang mở, không được ghi vào localStorage hay repository. Không chia sẻ token; nên giới hạn token vào repository này và chỉ cấp quyền Contents: Read and write. Trước khi nhập JSON thay thế toàn bộ danh mục, hãy tải bản sao lưu bằng nút **Tải JSON**.
