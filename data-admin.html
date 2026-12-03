@@ -7,7 +7,7 @@
   <meta name="description" content="Quản lý bảy danh mục JSON của NghĩaLQ TV">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Quản lý dữ liệu · NghĩaLQ TV</title>
-  <link rel="stylesheet" href="data-admin.css?v=20261203-v2">
+  <link rel="stylesheet" href="data-admin.css?v=20261203-ads-v1">
 </head>
 <body>
   <div class="glow" aria-hidden="true"></div>
@@ -18,7 +18,7 @@
     </header>
 
     <section class="intro">
-      <div><div class="eyebrow">NGHĨALQ TV · ADMIN PANEL</div><h1>Quản lý dữ liệu website</h1><p>Chỉnh sửa 7 file JSON trong thư mục <code>data/</code> mà không cần mở code.</p></div>
+      <div><div class="eyebrow">NGHĨALQ TV · ADMIN PANEL</div><h1>Quản lý dữ liệu website</h1><p>Chỉnh sửa dữ liệu JSON và link quảng cáo TikTok trực tiếp mà không cần mở code.</p></div>
       <div class="intro-stat"><strong id="totalRecords">—</strong><span>bản ghi trong 7 danh mục</span></div>
     </section>
 
@@ -33,6 +33,23 @@
         <label class="token-field">Fine-grained token<div class="token-wrap"><input id="token" type="password" placeholder="github_pat_..." autocomplete="off" autocapitalize="off" spellcheck="false"><button id="toggleToken" type="button">Hiện</button></div><small>Cấp quyền Contents: Read and write cho đúng repository này.</small></label>
       </div>
       <div class="toolbar"><button id="connectBtn" class="btn secondary" type="button">Kiểm tra kết nối & tải dữ liệu</button><span id="connectionState" class="state">Chưa kết nối</span></div>
+    </section>
+
+    <section class="panel ad-manager" aria-labelledby="adsTitle">
+      <div class="panel-title">
+        <div><span class="step">02A</span><div><h2 id="adsTitle">Quản lý link quảng cáo TikTok</h2><p>Chỉnh sửa trực tiếp danh sách URL quảng cáo đang dùng trên website.</p></div></div>
+        <span id="adsState" class="state">Chưa tải quảng cáo</span>
+      </div>
+      <div class="ads-toolbar">
+        <div><b id="adsCount">0 link quảng cáo</b><small>File lưu: <code>tiktok_ads/config.js</code></small></div>
+        <button id="addAdBtn" class="btn primary" type="button" disabled>＋ Thêm link quảng cáo</button>
+      </div>
+      <div id="adLinksList" class="ad-links-list"><div class="empty">Nhấn “Kiểm tra kết nối & tải dữ liệu” ở phía trên để tải danh sách quảng cáo.</div></div>
+      <div class="ads-footer">
+        <span id="adsDirtyState">Chưa có thay đổi</span>
+        <button id="saveAdsBtn" class="btn publish" type="button" disabled>↗ Lưu link quảng cáo lên GitHub</button>
+      </div>
+      <p class="ads-note">Lưu ý: Nút lưu này chỉ cập nhật file quảng cáo <code>tiktok_ads/config.js</code>, không thay đổi 7 danh mục JSON bên dưới. Sau khi lưu, GitHub Pages cần khoảng 1–3 phút để cập nhật.</p>
     </section>
 
     <div class="workgrid">
@@ -68,6 +85,6 @@
     </div>
     <footer>SubUnlock Studio · Không chỉnh sửa data.js, manifest hay các file khác khi bạn quản lý 7 danh mục JSON này.</footer>
   </div>
-  <script src="data-admin.js?v=20261203-v2" defer></script>
+  <script src="data-admin.js?v=20261203-ads-v1" defer></script>
 </body>
 </html>
