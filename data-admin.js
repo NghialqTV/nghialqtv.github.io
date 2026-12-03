@@ -12,8 +12,18 @@
   const $ = id => document.getElementById(id);
   const state = {config:null, files:{}, shas:{}, current:'apps.json', selected:-1, dirty:false, modified:new Set(), busy:false};
   const safe = value => value == null ? '' : String(value);
+  const FIELD_LABELS = {name:'Tiêu đề',title:'Tiêu đề',desc:'Giới thiệu',description:'Giới thiệu',link:'Link tải',url:'Đường dẫn',image:'Link ảnh',icon:'Link biểu tượng',banner:'Link ảnh banner',version:'Phiên bản',tag:'Nhãn',platform:'Nền tảng',platforms:'Nền tảng hỗ trợ',linkAndroid:'Link Android',linkIos:'Link iOS',getKeyLink:'Link lấy key',downloads:'Lượt tải',preview:'Ảnh xem trước'};
+  const EMPTY_TEMPLATES = {
+    'apps.json':{name:'',version:'',icon:'',link:'',platform:'',banner:'',getKeyLink:''},
+    'file-le.json':{name:'',desc:'',link:'',image:'',linkAndroid:'',linkIos:'',platforms:[]},
+    'ipa.json':{name:'',desc:'',version:'',tag:'',platform:'',icon:'',image:'',link:'',getKeyLink:'',preview:[]},
+    'keys.json':{name:'',version:'',icon:'',platform:'',link:''},
+    'modpacks.json':{name:'',desc:'',link:'',image:'',tag:'',downloads:0},
+    'mods.json':{name:'',icon:'',link:''},
+    'resources.json':{name:'',version:'',link:'',image:''}
+  };
   const clone = value => JSON.parse(JSON.stringify(value));
-  const setNotice = (message,kind='') => { const n=$('notice');n.textContent=message;n.className='notice '+kind;n.hidden=false; };
+  const setNotice = (message,kind='') => { const n=$('notice');n.textContent=message;n.className='notice '+kind;n.hidden=false; if(kind==='error'){try{n.scrollIntoView({behavior:'smooth',block:'center'});}catch(_){}} };
   const setState = (message,kind='') => { $('connectionState').textContent=message;$('connectionState').className='state '+kind; };
   const fileMeta = file => FILES.find(x=>x.file===file) || {file,label:file};
   const currentData = () => state.files[state.current] || [];
@@ -104,7 +114,7 @@
   }
   function createField(key,value,exists=true){
     const wrapper=document.createElement('label');wrapper.className='field';
-    const label=document.createElement('span');label.innerHTML='';label.append(document.createTextNode(key+' '));const code=document.createElement('code');code.textContent=key;label.replaceChildren(code);wrapper.appendChild(label);
+    const label=document.createElement('span');label.className='field-label';label.append(document.createTextNode(FIELD_LABELS[key]||key+' '));const code=document.createElement('code');code.textContent=key;label.appendChild(code);wrapper.appendChild(label);
     const type=fieldType(value,key);let control;
     if(type==='textarea'||type==='array'||type==='object'){
       control=document.createElement('textarea');control.spellcheck=false;
@@ -158,16 +168,17 @@
     catch(e){setNotice(e.message,'error');}
   }
   function templateRecord(){
-    const first=currentData()[0];if(!first)return {name:'Mục mới',link:''};
+    const first=currentData()[0];
+    if(!first){const empty=clone(EMPTY_TEMPLATES[state.current]||{name:'',desc:'',link:'',image:''});if(Object.prototype.hasOwnProperty.call(empty,'name'))empty.name='Mục mới';return empty;}
     const result=clone(first);for(const [key,value] of Object.entries(result)){
       if(Array.isArray(value))result[key]=[];else if(typeof value==='number')result[key]=0;else if(typeof value==='boolean')result[key]=false;else if(value&&typeof value==='object')result[key]={};else result[key]='';
     }
     if(Object.prototype.hasOwnProperty.call(result,'name'))result.name='Mục mới';return result;
   }
   function addRecord(){
-    if(!state.files[state.current]){setNotice('Hãy kết nối GitHub và tải dữ liệu trước.','error');return;}
+    if(!Array.isArray(state.files[state.current])){setNotice('Chưa tải được dữ liệu từ GitHub. Hãy kéo lên phần “Kết nối GitHub”, nhập token rồi nhấn “Kiểm tra kết nối & tải dữ liệu”. Sau khi trạng thái báo Đã kết nối, bạn mới có thể thêm mục.','error');return;}
     if(state.dirty&&!confirm('Bỏ phần chỉnh sửa chưa áp dụng để tạo mục mới?'))return;
-    const record=templateRecord();state.files[state.current].push(record);state.modified.add(state.current);state.selected=state.files[state.current].length-1;state.dirty=false;updateStats();renderRecords();renderForm();updateDirty();setNotice('Đã tạo bản nháp mới. Điền thông tin rồi nhấn “Áp dụng chỉnh sửa”, sau đó lưu lên GitHub.','success');
+    const record=templateRecord();state.files[state.current].push(record);state.modified.add(state.current);state.selected=state.files[state.current].length-1;state.dirty=false;updateStats();renderRecords();renderForm();updateDirty();setNotice('Đã tạo bản nháp mới. Điền thông tin rồi nhấn “Áp dụng chỉnh sửa”, sau đó lưu lên GitHub.','success');try{$('recordForm').scrollIntoView({behavior:'smooth',block:'start'});$('recordForm').querySelector('input,textarea,select')?.focus({preventScroll:true});}catch(_){};
   }
   function deleteRecord(){
     if(state.selected<0)return;const record=currentData()[state.selected];if(!confirm('Xóa mục “'+primaryText(record)+'” khỏi '+state.current+'?'))return;
