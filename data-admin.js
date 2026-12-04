@@ -222,7 +222,7 @@
   function addRecord(){
     if(!state.files[state.current]){setNotice('Hãy kết nối GitHub và tải dữ liệu trước.','error');return;}
     if(state.dirty&&!confirm('Bỏ phần chỉnh sửa chưa áp dụng để tạo mục mới?'))return;
-    const record=templateRecord();state.files[state.current].push(record);state.modified.add(state.current);state.selected=state.files[state.current].length-1;state.dirty=false;updateStats();renderRecords();renderForm();updateDirty();setNotice('Đã tạo bản nháp mới. Điền thông tin rồi nhấn “Áp dụng chỉnh sửa”, sau đó lưu lên GitHub.','success');
+    const record=templateRecord();state.files[state.current].unshift(record);state.modified.add(state.current);state.selected=0;state.dirty=false;updateStats();renderRecords();renderForm();updateDirty();setNotice('Đã tạo bản nháp mới ở đầu danh sách. Điền thông tin rồi nhấn “Áp dụng chỉnh sửa”, sau đó lưu lên GitHub.','success');
   }
   function deleteRecord(){
     if(state.selected<0)return;const record=currentData()[state.selected];if(!confirm('Xóa mục “'+primaryText(record)+'” khỏi '+state.current+'?'))return;
@@ -254,7 +254,14 @@
     if(!file)return;if(state.dirty&&!confirm('Bạn có thay đổi chưa áp dụng. Thay thế toàn bộ danh mục bằng file nhập?'))return;
     try{const parsed=JSON.parse(await file.text());if(!Array.isArray(parsed))throw Error('File nhập phải chứa một mảng JSON [...] .');if(parsed.some(x=>!x||typeof x!=='object'||Array.isArray(x)))throw Error('Mỗi phần tử phải là một đối tượng JSON.');
       if(!confirm('Thay toàn bộ '+state.current+' bằng '+parsed.length+' bản ghi trong file '+file.name+'? Bản cũ sẽ chỉ bị thay thế trên bản nháp cho đến khi bạn lưu GitHub.'))return;
-      state.files[state.current]=parsed;state.modified.add(state.current);state.selected=parsed.length?0:-1;state.dirty=false;renderAll();renderForm();updateDirty();setNotice('Đã nhập '+parsed.length+' bản ghi. Kiểm tra dữ liệu rồi nhấn lưu lên GitHub.','success');
+      // Ưu tiên các bản ghi mới từ file nhập lên đầu; giữ nguyên thứ tự của từng nhóm.
+      const previous=currentData();
+      const identity=record=>String(record.id||record.link||record.url||record.name||record.title||JSON.stringify(record));
+      const previousIds=new Set(previous.map(identity));
+      const newRecords=parsed.filter(record=>!previousIds.has(identity(record)));
+      const existingRecords=parsed.filter(record=>previousIds.has(identity(record)));
+      const ordered=[...newRecords,...existingRecords];
+      state.files[state.current]=ordered;state.modified.add(state.current);state.selected=ordered.length?0:-1;state.dirty=false;renderAll();renderForm();updateDirty();setNotice('Đã nhập '+ordered.length+' bản ghi. Mục mới được đưa lên đầu danh sách. Kiểm tra dữ liệu rồi nhấn lưu lên GitHub.','success');
     }catch(e){setNotice('Không thể nhập JSON: '+e.message,'error');}
     $('importInput').value='';
   }
