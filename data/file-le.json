@@ -1,5 +1,17 @@
 [
   {
+    "name": "VIOET SANRIO",
+    "desc": "Android - IOS",
+    "link": "",
+    "image": "https://cdn.upanhlaylink.com/i/20b5hrfK.png",
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-violet-sanrio",
+    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-violet-sanrio",
+    "platforms": [
+      "Android",
+      "IOS"
+    ]
+  },
+  {
     "name": "Bot Auto Mod Skin",
     "desc": "UPDATE 17.11",
     "link": "https://t.me/ModSkinNghiaTVBot",
