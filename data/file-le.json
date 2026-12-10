@@ -199,14 +199,15 @@
     ]
   },
   {
-    "name": "Mod Skin Nakroth Denji",
-    "desc": "Đã Cập Nhật",
+    "name": "Tamyn Minato",
+    "desc": "Đã Cập Nhật 10.12",
     "link": "",
-    "image": "https://cdn.upanhlaylink.com/i/mMQkbMzZ.png",
-    "linkAndroid": "https://www.mediafire.com/file/2wrbmsi1k1ql6ei/Nakroth_Denji.zip/file",
-    "linkIos": "",
+    "image": "https://cdn.upanhlaylink.com/i/l0JuMIEE.jpg",
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=tamyn-minato-android",
+    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=tamyn-minato-10-12-ios",
     "platforms": [
-      "Android"
+      "Android",
+      "IOS"
     ]
   }
 ]
