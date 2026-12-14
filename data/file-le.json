@@ -34,11 +34,11 @@
   },
   {
     "name": "Tamyn STL ROBOT",
-    "desc": "Đã Cập Nhật",
+    "desc": "Đã Cập Nhật 11.12",
     "link": "",
     "image": "https://cdn.upanhlaylink.com/i/QO9WfKmZ.png",
-    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=android-tamyn-robot",
-    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=ios-tamyn-robot",
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=tamyn-robot-android",
+    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=tamyn-robot-ios",
     "platforms": [
       "android",
       "ios"
