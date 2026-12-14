@@ -1,25 +1,23 @@
-
+// Danh sách link quảng cáo TikTok - chỉnh sửa tại data-admin.html
 window.TIKTOK_AD_LINKS = [
-  // 10 quảng cáo TikTok Shop cũ
-  "https://shop.tiktok.com/vn/pdp/1736126356035962011?_t=ZS-9AZg2xCIKhB",
-  "https://shop.tiktok.com/vn/pdp/1736078943635146456?_t=ZS-9AZfzqNMkkv",
-  "https://shop.tiktok.com/vn/pdp/1732470180455482934?_t=ZS-9AZfsqw4TVU",
-  "https://shop.tiktok.com/vn/pdp/1729432977245309663?_t=ZS-9AZfqubZFXZ",
-  "https://shop.tiktok.com/vn/pdp/1731624222207871328?_t=ZS-9AZfqB5ly4r",
-  "https://shop.tiktok.com/vn/pdp/1733476341175977209?_t=ZS-9AZflnfbVw4",
-  "https://shop.tiktok.com/vn/pdp/1734808883806242382?_t=ZS-9AZflSBT75w",
-  "https://shop.tiktok.com/vn/pdp/1734581980318369470?_t=ZS-9AZfjvnrfcq",
-  "https://shop.tiktok.com/vn/pdp/1736291789786613203?_t=ZS-9APkIH1VRwb",
-  "https://shop.tiktok.com/vn/pdp/1732160037739071214?_t=ZS-9APkGu7SVGe",
-
-  // 9 quảng cáo TikTok mới
-  "https://vt.tiktok.com/ZS9yWJnEfaXms-cUvsM/",
-  "https://vt.tiktok.com/ZS9yWJXNrfp3N-w3Msj/",
-  "https://vt.tiktok.com/ZS9yWJmpvLA5y-mHmYj/",
-  "https://vt.tiktok.com/ZS9yWJmAQ9WUo-qeluW/",
-  "https://vt.tiktok.com/ZS9yWJmS1hb6P-mIUfS/",
-  "https://vt.tiktok.com/ZS9yWeUrayGBW-TNLIM/",
-  "https://vt.tiktok.com/ZS9yWeUSoVBPg-mtnqg/",
-  "https://vt.tiktok.com/ZS9yWeujrhFPH-a8mYq/",
-  "https://vt.tiktok.com/ZS9yWetm5J1Ps-Jlae7/"
+  "https://vt.tiktok.com/ZS9f5QRfqM6TB-zyyY3/",
+  "https://vt.tiktok.com/ZS9f5Q2eEPt5J-4XXtY/",
+  "https://vt.tiktok.com/ZS9PVoPeEoRFw-eIq33/",
+  "https://vt.tiktok.com/ZS9PVo9aH9Xq6-EolVZ/",
+  "https://vt.tiktok.com/ZS9PVosvfm4bB-Bkl5Q/",
+  "https://vt.tiktok.com/ZS9PVoTVooqod-BABZs/",
+  "https://vt.tiktok.com/ZS9Pq1Ra1GVse-lZuBs/",
+  "https://vt.tiktok.com/ZS9Pq12mCLjmv-12ZTe/",
+  "https://vt.tiktok.com/ZS9Pq1MgKhECS-Hl2gZ/",
+  "https://vt.tiktok.com/ZS9Pq1Bg2jkBW-r7tzI/",
+  "https://vt.tiktok.com/ZS9aLo4ygfRx7-sCyDW/",
+  "https://vt.tiktok.com/ZS9aLosVUR8XA-1dB0U/",
+  "https://vt.tiktok.com/ZS9aLotRHPrV9-Yhfgi/",
+  "https://vt.tiktok.com/ZS9aLoWkjRQsC-WnGzi/",
+  "https://vt.tiktok.com/ZS9aLowavSDf3-8gVCF/",
+  "https://vt.tiktok.com/ZS9aLoEjFJPJD-l7NK9/",
+  "https://vt.tiktok.com/ZS9aN1Jg3rDNj-ZDBFy/",
+  "https://vt.tiktok.com/ZS9aN18yjMkyL-rkwiO/",
+  "https://vt.tiktok.com/ZS9aN1FMWbwHY-ibf6S/",
+  "https://vt.tiktok.com/ZS9f5x3NVYfTE-pEpUf/"
 ];
