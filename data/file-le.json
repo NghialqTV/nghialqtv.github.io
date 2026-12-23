@@ -1,5 +1,16 @@
 [
   {
+    "name": "OMEN HIDAN",
+    "desc": "Full Hiệu Ứng - Nút Bấm",
+    "link": "",
+    "image": "",
+    "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=omen-hiddan",
+    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=omen-hiddan",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
     "name": "Ngộ Không TOM",
     "desc": "Full Hiệu Ứng",
     "link": "",
