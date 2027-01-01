@@ -3,10 +3,13 @@
     "name": "BILLOW THIÊN TƯỚNG HOK",
     "desc": "",
     "link": "",
-    "image": "",
+    "image": "https://cdn.upanhlaylink.com/i/jWA6mBxR.png",
     "linkAndroid": "https://nghialqtv.github.io/SubUnlock/index.html?id=billow-hok-android",
-    "linkIos": "",
-    "platforms": []
+    "linkIos": "https://nghialqtv.github.io/SubUnlock/index.html?id=billow-hok-ios",
+    "platforms": [
+      "Android",
+      "IOS"
+    ]
   },
   {
     "name": "EDRAS VẤN TẤM KIẾM",
